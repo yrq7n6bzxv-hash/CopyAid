@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.322
+CopyAid keeps a searchable clipboard history on your Mac. Open it with
+
+00:00:04.322 --> 00:00:08.644
+Option Command C. Click an item to copy it, then press Command
+
+00:00:08.644 --> 00:00:12.967
+V in your destination app. These examples use fictional clipboard content.
+
+00:00:12.967 --> 00:00:17.389
+Search for a word or phrase, and narrow the results to text,
+
+00:00:17.389 --> 00:00:21.811
+images, files, or snippets. Select a history row and press Space to
+
+00:00:21.811 --> 00:00:26.233
+preview it. CopyAid also keeps rich text and file references.
+
+00:00:26.233 --> 00:00:29.275
+Right click an item and choose Set Collection to group related entries.
+
+00:00:29.275 --> 00:00:32.317
+Use the collection filter to focus on one project. Pin important items,
+
+00:00:32.317 --> 00:00:35.358
+and drag rows to arrange them in the order that works for
+
+00:00:35.358 --> 00:00:38.400
+you.
+
+00:00:38.400 --> 00:00:42.944
+Save a useful reply, signature, or other text as a named snippet.
+
+00:00:42.944 --> 00:00:47.489
+Select the item and click Snippet. Snippets are pinned and remain available
+
+00:00:47.489 --> 00:00:52.033
+when you clear ordinary history. You can still delete a snippet individually.
+
+00:00:52.033 --> 00:00:56.922
+Right click a text item and open Copy Transformed. Trim extra whitespace,
+
+00:00:56.922 --> 00:01:01.811
+decode a URL, or format valid JSON. The transformed result is copied
+
+00:01:01.811 --> 00:01:06.700
+to the clipboard. Paste it into your destination app with Command V.
+
+00:01:06.700 --> 00:01:10.253
+Focus a history row and press Enter to copy it and return
+
+00:01:10.253 --> 00:01:13.807
+to your previous app. Shift Enter copies plain text and returns. Press
+
+00:01:13.807 --> 00:01:17.360
+Command V in your app to paste. To build a sequence, select
+
+00:01:17.360 --> 00:01:20.913
+each item and click Stack. Choose Paste Stack, Use Stack from the
+
+00:01:20.913 --> 00:01:24.467
+menu bar menu to see the queue.
+
+00:01:24.467 --> 00:01:28.439
+In a compatible app, use Services, Paste Next from CopyAid, or press
+
+00:01:28.439 --> 00:01:32.411
+Shift Command V. Each use supplies one item and advances the queue.
+
+00:01:32.411 --> 00:01:36.383
+The last delivery empties the stack, while history stays available. Ordinary Command
+
+00:01:36.383 --> 00:01:40.356
+V does not advance it. If the service is disabled or the
+
+00:01:40.356 --> 00:01:44.328
+shortcut conflicts, enable it or choose another shortcut in macOS Keyboard settings,
+
+00:01:44.328 --> 00:01:48.300
+under Services.
+
+00:01:48.300 --> 00:01:52.227
+Right click the menu bar icon to open Preferences. Set the history
+
+00:01:52.227 --> 00:01:56.153
+limit, change the global shortcut, choose launch at login, and add applications
+
+00:01:56.153 --> 00:02:00.080
+to the ignore list. Copies from ignored apps are not saved. The
+
+00:02:00.080 --> 00:02:04.007
+Paste Next shortcut instructions are shown here too. CopyAid does not request
+
+00:02:04.007 --> 00:02:07.933
+Accessibility permission.
+
+00:02:07.933 --> 00:02:12.325
+Pause and resume capture from the menu bar menu. Delete individual entries,
+
+00:02:12.325 --> 00:02:16.717
+or clear history when you want. Clear Unpinned keeps pinned items. Saved
+
+00:02:16.717 --> 00:02:21.108
+clipboard payloads are encrypted locally. CopyAid has no account, cloud sync, analytics,
+
+00:02:21.108 --> 00:02:25.500
+advertising, or tracking.
