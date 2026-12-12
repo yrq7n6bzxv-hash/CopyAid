@@ -27,29 +27,38 @@
       <header class="document-intro">
         <p class="eyebrow">Legal</p>
         <h1 class="page-title">Privacy Policy</h1>
-        <p class="lede">Last updated September 14, 2026</p>
+        <p class="lede">Last updated December 12, 2026</p>
       </header>
 
       <div class="document-body">
         <section>
-          <h2>The short version</h2>
-          <p>The CopyAid app does not collect, transmit, sell, or share your clipboard data or personal information. Your clipboard history is stored locally on your Mac and is never sent to us.</p>
+          <h2>What stays on your Mac</h2>
+          <p>CopyAid stores your clipboard history locally. We do not receive, sell or use your clipboard contents for advertising or training AI models. CopyAid has no accounts, analytics, tracking or history sync service.</p>
         </section>
 
         <section>
-          <h2>Clipboard data</h2>
-          <p>CopyAid reads the macOS system clipboard to provide clipboard history, search, pinning, organization, and paste features. Saved clipboard content is stored in the app’s local sandbox and encrypted at rest using cryptography provided by Apple’s operating system.</p>
-          <p>CopyAid does not operate a server and does not upload or synchronize your clipboard history. It has no user accounts, advertising, analytics, or tracking.</p>
+          <h2>Clipboard access and consent</h2>
+          <p>Starting with CopyAid 3.0.1, background capture starts only after you choose <strong>Enable History</strong>. Choosing <strong>Not now</strong> leaves capture off. You can enable it later by right-clicking the menu bar icon. Older versions can start capture automatically when you launch the app.</p>
+          <p>When active, CopyAid checks for new copies in the background. These can contain sensitive information. To support search, organization and reuse, it can save text, formatting, images, file paths and details such as the source app and time of the copy. Clipboard content is encrypted on your Mac using Apple’s operating system cryptography. The key and preferences are stored locally.</p>
+          <p>Use the menu bar icon to pause capture or exclude apps in Preferences. In version 3.0.1, choose <strong>Protection &amp; Backup → Disable Capture</strong> to withdraw permission. This leaves existing items intact. Optional protection uses macOS authentication and pauses capture and Services while CopyAid is locked.</p>
         </section>
 
         <section>
-          <h2>Preferences and permissions</h2>
-          <p>Settings such as your history limits and app preferences are stored locally on your Mac. CopyAid does not request Accessibility permission, synthesize keyboard events, or globally monitor paste keys. Ordered stacks use native macOS Services when you invoke Paste Next in a compatible destination app.</p>
+          <h2>Writing tools and automation</h2>
+          <p>On supported Macs, writing tools process the text in the editor only when you request it. Summaries, rewriting and proofreading use Apple’s on-device model. Translation uses installed languages. These tools do not send your history to a cloud AI service or save results automatically.</p>
+          <p>Search, text transformations and image text recognition run locally. Workflows and favorite sequences are encrypted on your Mac. If you enable an automatic workflow, it may add transformed text to history. Shortcuts actions process the input you supply and return the result to your shortcut.</p>
+        </section>
+
+        <section>
+          <h2>Sharing, Services and backups</h2>
+          <p>When you share, open a link, compose an email or use a macOS Service, the chosen app receives the relevant selection, address or result. Its own privacy practices apply. CopyAid does not request Accessibility access, simulate keystrokes or monitor paste keys.</p>
+          <p>You can export a password-protected backup to a location you select. It includes history, collections and snippets. File entries contain paths only. If you choose a synced folder, its provider may sync the encrypted backup. Keep the password safe and delete exported copies separately.</p>
         </section>
 
         <section>
           <h2>Retention and deletion</h2>
-          <p>Clipboard items remain on your Mac according to the history limits you choose. You can remove individual items or clear history from within CopyAid. Uninstalling CopyAid does not necessarily remove its sandbox container; you can delete the app’s container from your user Library if you want to remove all remaining local data.</p>
+          <p>You can set a history limit and optionally expire unpinned items after 1, 7 or 30 days. Automatic expiry is off by default. You can delete individual items or clear history. Clearing history keeps snippets, which you can delete separately. For undo, an encrypted copy of an individually deleted item may remain in memory for up to 60 seconds.</p>
+          <p>Uninstalling the app may leave its sandbox container on your Mac. To remove the remaining app data, quit CopyAid and delete its container from your user Library. This does not remove copies you exported or shared.</p>
         </section>
 
         <section>
